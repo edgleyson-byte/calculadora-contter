@@ -1,0 +1,413 @@
+/* ===========================
+   CONTTER CALCULADORA
+   style.css
+=========================== */
+
+:root{
+    --primary:#1F3F70;
+    --secondary:#F4911C;
+    --white:#FFFFFF;
+    --background:#EEF3F8;
+    --border:#E6EAF0;
+    --text:#2E3135;
+    --text-light:#6B7280;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:linear-gradient(135deg,#1F3F70 0%,#29538D 100%);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* Fundo */
+
+.background{
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at top right,rgba(244,145,28,.12),transparent 30%),
+        radial-gradient(circle at bottom left,rgba(255,255,255,.08),transparent 35%);
+    z-index:0;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    position:relative;
+    z-index:2;
+}
+
+.card{
+
+    width:100%;
+    max-width:540px;
+
+    background:#FFF;
+
+    border-radius:24px;
+
+    padding:45px;
+
+    box-shadow:
+    0 25px 70px rgba(0,0,0,.18);
+
+    animation:fade .6s ease;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+.logo{
+
+    width:180px;
+
+    display:block;
+
+    margin:auto;
+
+    margin-bottom:28px;
+
+}
+
+h1{
+
+    text-align:center;
+
+    color:var(--primary);
+
+    font-size:30px;
+
+    font-weight:800;
+
+    margin-bottom:10px;
+
+}
+
+.descricao{
+
+    text-align:center;
+
+    color:var(--text-light);
+
+    line-height:1.6;
+
+    margin-bottom:35px;
+
+}
+
+.formulario{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+.campo label{
+
+    display:block;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    margin-bottom:10px;
+
+}
+
+.campo input{
+
+    width:100%;
+
+    height:58px;
+
+    border:2px solid var(--border);
+
+    border-radius:14px;
+
+    padding:0 18px;
+
+    font-size:20px;
+
+    transition:.25s;
+
+    background:#FAFBFD;
+
+}
+
+.campo input:focus{
+
+    outline:none;
+
+    border-color:var(--secondary);
+
+    background:white;
+
+    box-shadow:0 0 0 4px rgba(244,145,28,.15);
+
+}
+
+/* Remove as setinhas do input number */
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button{
+    -webkit-appearance:none;
+    margin:0;
+}
+
+input[type=number]{
+    -moz-appearance:textfield;
+}
+
+.resultado{
+
+    margin-top:35px;
+
+    border-radius:18px;
+
+    background:#F8FAFC;
+
+    border:1px solid #EEF2F7;
+
+    overflow:hidden;
+
+}
+
+.resultado-header{
+
+    background:var(--primary);
+
+    color:white;
+
+    text-align:center;
+
+    padding:14px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+}
+
+.linha{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 25px;
+
+}
+
+.linha span{
+
+    color:var(--text-light);
+
+    font-size:16px;
+
+}
+
+.linha strong{
+
+    color:var(--primary);
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+.divisor{
+
+    height:1px;
+
+    background:#E5EAF0;
+
+    margin:0 25px;
+
+}
+
+.total{
+
+    text-align:center;
+
+    padding:28px;
+
+}
+
+.total span{
+
+    color:var(--text-light);
+
+    font-size:13px;
+
+    letter-spacing:2px;
+
+}
+
+.total h2{
+
+    margin-top:12px;
+
+    color:var(--secondary);
+
+    font-size:48px;
+
+    font-weight:800;
+
+}
+
+.acoes{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:30px;
+
+}
+
+button{
+
+    flex:1;
+
+    height:54px;
+
+    border:none;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    transition:.25s;
+
+}
+
+#copiar{
+
+    background:var(--secondary);
+
+    color:white;
+
+}
+
+#copiar:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 28px rgba(244,145,28,.35);
+
+}
+
+#limpar{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+#limpar:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 28px rgba(31,63,112,.25);
+
+}
+
+footer{
+
+    margin-top:28px;
+
+    text-align:center;
+
+    color:#98A2B3;
+
+    font-size:13px;
+
+}
+
+footer strong{
+
+    color:var(--primary);
+
+}
+
+/* Responsivo */
+
+@media(max-width:650px){
+
+.card{
+
+padding:28px;
+
+}
+
+.logo{
+
+width:150px;
+
+}
+
+h1{
+
+font-size:25px;
+
+}
+
+.total h2{
+
+font-size:40px;
+
+}
+
+.acoes{
+
+flex-direction:column;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+}

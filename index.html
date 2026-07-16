@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cálculo das Taxas da Fatura</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<main class="container">
+
+    <div class="card">
+
+        <img src="img/logo.png" alt="Contter" class="logo">
+
+        <h1>Cálculo das Taxas da Fatura</h1>
+
+        <p class="descricao">
+            Simule rapidamente quanto o cliente pagará na fatura após a compensação da energia.
+        </p>
+
+        <div class="formulario">
+
+            <div class="campo">
+
+                <label for="compensacao">
+                    Compensação (kWh)
+                </label>
+
+                <input
+                    id="compensacao"
+                    type="number"
+                    placeholder="Ex.: 500">
+
+            </div>
+
+            <div class="campo">
+
+                <label for="ip">
+                    Iluminação Pública (%)
+                </label>
+
+                <input
+                    id="ip"
+                    type="number"
+                    step="0.1"
+                    placeholder="Ex.: 9,5">
+
+            </div>
+
+        </div>
+
+        <section class="resultado">
+
+            <div class="resultado-header">
+                Resultado
+            </div>
+
+            <div class="linha">
+
+                <span>Fio B</span>
+
+                <strong id="fioB">
+                    R$ 0,00
+                </strong>
+
+            </div>
+
+            <div class="linha">
+
+                <span>Iluminação Pública</span>
+
+                <strong id="valorIP">
+                    R$ 0,00
+                </strong>
+
+            </div>
+
+            <div class="divisor"></div>
+
+            <div class="total">
+
+                <span>TOTAL DA FATURA</span>
+
+                <h2 id="total">
+                    R$ 0,00
+                </h2>
+
+            </div>
+
+        </section>
+
+        <div class="acoes">
+
+            <button id="copiar">
+
+                Copiar Resultado
+
+            </button>
+
+            <button id="limpar">
+
+                Nova Simulação
+
+            </button>
+
+        </div>
+
+        <footer>
+
+            Desenvolvido por
+
+            <strong>Edgleyson Fernandes</strong>
+
+        </footer>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
